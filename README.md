@@ -8,7 +8,7 @@ Projekt powstał w ramach studiów podyplomowych z AI i uczenia maszynowego. Aut
 
 Do uruchomienia aplikacji potrzebujesz Pythona, połączenia z internetem i własnego klucza OpenAI API z dostępem do modelu używanego przez aplikację. Wywołania wykonane przy użyciu tego klucza są rozliczane na Twoim koncie API. Klucz możesz utworzyć w [panelu OpenAI API](https://platform.openai.com/api-keys).
 
-1. Pobierz projekt i rozpakuj ZIP. Otwórz folder zawierający plik `requirements.txt`. W pasku adresu Eksploratora plików wpisz `powershell` i naciśnij Enter.
+1. Pobierz projekt. Otwórz folder zawierający plik `requirements.txt`. W pasku adresu Eksploratora plików wpisz `powershell` i naciśnij Enter.
 2. Utwórz osobne środowisko Pythona i zainstaluj biblioteki projektu. Wykonaj kolejno:
 
    ```powershell
